@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get ThumbNail</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='/css/style.css') }}"> 
+</head>
+<body>
+    <h1>Copie o link do Video e Baixe a logo</h1>
+    <input type="url" id="link_video" name="link_video" required>
+    <button onclick="getThumb()">Baixe Agora</button>
+    <div>
+        <img id="img" src="">
+    </div>
+    <footer id="footer">
+        <p>&copy; 2025 Extrator de ThumbNails - Desenvolvido por Joao Pedro</p>
+        <p>Projeto Flask com pyodbc e JavaScript Simples</p>
+    </footer>
+</body>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</html>
